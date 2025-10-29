@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreativeFlow Agency - Agencia Digital Innovadora</title>
+    <meta name="description" content="CreativeFlow Agency - Transformamos ideas en experiencias digitales extraordinarias. Diseño web, branding y marketing digital de vanguardia.">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="styles.css" as="style">
+    <link rel="preload" href="script.js" as="script">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="logo-animation">
+                <div class="logo-circle"></div>
+                <div class="logo-text">CreativeFlow</div>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <div class="logo-shape"></div>
+                    </div>
+                    <span class="logo-text">CreativeFlow</span>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Inicio</a></li>
+                        <li><a href="#services" class="nav-link">Servicios</a></li>
+                        <li><a href="#work" class="nav-link">Trabajo</a></li>
+                        <li><a href="#about" class="nav-link">Nosotros</a></li>
+                        <li><a href="#team" class="nav-link">Equipo</a></li>
+                        <li><a href="#contact" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-actions">
+                    <button class="theme-toggle" aria-label="Cambiar tema">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <a href="#contact" class="btn btn-primary">Empezar Proyecto</a>
+                </div>
+                
+                <button class="menu-toggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content animate-on-scroll">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line stagger-child">Transformamos</span>
+                        <span class="title-line stagger-child">Ideas en</span>
+                        <span class="title-line stagger-child highlight">Experiencias</span>
+                        <span class="title-line stagger-child">Digitales</span>
+                    </h1>
+                    
+                    <p class="hero-description stagger-child">
+                        Somos una agencia digital de vanguardia que combina creatividad, 
+                        tecnología y estrategia para crear experiencias digitales que 
+                        conectan, inspiran y convierten.
+                    </p>
+                    
+                    <div class="hero-actions stagger-child">
+                        <a href="#work" class="btn btn-primary btn-large">
+                            Ver Nuestro Trabajo
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#about" class="btn btn-outline btn-large">
+                            Conocer Más
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats stagger-child">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="150">0</span>
+                            <span class="stat-label">Proyectos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="98">0</span>
+                            <span class="stat-label">% Satisfacción</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Años</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="floating-elements">
+                        <div class="floating-card card-1">
+                            <div class="card-content">
+                                <i class="fas fa-palette"></i>
+                                <span>Diseño</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <div class="card-content">
+                                <i class="fas fa-code"></i>
+                                <span>Desarrollo</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-3">
+                            <div class="card-content">
+                                <i class="fas fa-rocket"></i>
+                                <span>Marketing</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-4">
+                            <div class="card-content">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Analytics</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-shape">
+                        <div class="shape-inner"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span class="scroll-text">Scroll</span>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Servicios</span>
+                <h2 class="section-title">
+                    Soluciones Digitales 
+                    <span class="highlight">Integrales</span>
+                </h2>
+                <p class="section-description">
+                    Ofrecemos un ecosistema completo de servicios digitales diseñados 
+                    para impulsar tu marca hacia el éxito.
+                </p>
+            </div>
+            
+            <div class="services-grid animate-on-scroll">
+                <div class="service-card stagger-child" data-service="design">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3 class="service-title">Diseño UI/UX</h3>
+                    <p class="service-description">
+                        Creamos interfaces intuitivas y experiencias de usuario 
+                        excepcionales que convierten visitantes en clientes.
+                    </p>
+                    <ul class="service-features">
+                        <li>Investigación de usuarios</li>
+                        <li>Prototipado interactivo</li>
+                        <li>Diseño responsive</li>
+                        <li>Testing de usabilidad</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+                
+                <div class="service-card stagger-child" data-service="development">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3 class="service-title">Desarrollo Web</h3>
+                    <p class="service-description">
+                        Desarrollamos sitios web y aplicaciones robustas, escalables 
+                        y optimizadas para el rendimiento.
+                    </p>
+                    <ul class="service-features">
+                        <li>Frontend moderno</li>
+                        <li>Backend escalable</li>
+                        <li>APIs RESTful</li>
+                        <li>Optimización SEO</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+                
+                <div class="service-card stagger-child" data-service="branding">
+                    <div class="service-icon">
+                        <i class="fas fa-gem"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3 class="service-title">Branding</h3>
+                    <p class="service-description">
+                        Construimos identidades de marca sólidas y memorables 
+                        que conectan emocionalmente con tu audiencia.
+                    </p>
+                    <ul class="service-features">
+                        <li>Identidad visual</li>
+                        <li>Logo y tipografía</li>
+                        <li>Guías de marca</li>
+                        <li>Aplicaciones de marca</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+                
+                <div class="service-card stagger-child" data-service="marketing">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                        <div class="icon-bg"></div>
+                    </div>
+                    <h3 class="service-title">Marketing Digital</h3>
+                    <p class="service-description">
+                        Estrategias de marketing digital data-driven que maximizan 
+                        tu ROI y aceleran el crecimiento.
+                    </p>
+                    <ul class="service-features">
+                        <li>SEO/SEM</li>
+                        <li>Social Media</li>
+                        <li>Email Marketing</li>
+                        <li>Analytics</li>
+                    </ul>
+                    <div class="service-hover-effect"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">
+                    Proyectos que 
+                    <span class="highlight">Inspiran</span>
+                </h2>
+                <p class="section-description">
+                    Cada proyecto es una historia única de innovación, 
+                    creatividad y resultados excepcionales.
+                </p>
+            </div>
+            
+            <div class="work-filter animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+            </div>
+            
+            <div class="work-grid animate-on-scroll">
+                <div class="work-item stagger-child" data-category="web branding">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="TechStart Dashboard">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3 class="work-title">TechStart Dashboard</h3>
+                                <p class="work-category">Web App • Branding</p>
+                                <div class="work-actions">
+                                    <a href="#" class="work-link" data-type="view">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="work-link" data-type="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item stagger-child" data-category="mobile">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="FitLife App">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3 class="work-title">FitLife App</h3>
+                                <p class="work-category">Mobile App</p>
+                                <div class="work-actions">
+                                    <a href="#" class="work-link" data-type="view">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="work-link" data-type="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item stagger-child" data-category="ecommerce">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="Luxe Store">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3 class="work-title">Luxe Store</h3>
+                                <p class="work-category">E-commerce</p>
+                                <div class="work-actions">
+                                    <a href="#" class="work-link" data-type="view">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="work-link" data-type="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item stagger-child" data-category="web">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop" alt="GreenTech Landing">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3 class="work-title">GreenTech Landing</h3>
+                                <p class="work-category">Landing Page</p>
+                                <div class="work-actions">
+                                    <a href="#" class="work-link" data-type="view">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="work-link" data-type="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item stagger-child" data-category="branding">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&h=400&fit=crop" alt="Artisan Branding">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3 class="work-title">Artisan Branding</h3>
+                                <p class="work-category">Brand Identity</p>
+                                <div class="work-actions">
+                                    <a href="#" class="work-link" data-type="view">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="work-link" data-type="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item stagger-child" data-category="web ecommerce">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=400&fit=crop" alt="BookHub Platform">
+                        <div class="work-overlay">
+                            <div class="work-info">
+                                <h3 class="work-title">BookHub Platform</h3>
+                                <p class="work-category">Web Platform</p>
+                                <div class="work-actions">
+                                    <a href="#" class="work-link" data-type="view">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="work-link" data-type="external">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="work-cta animate-on-scroll">
+                <a href="#contact" class="btn btn-primary btn-large">
+                    Iniciar Tu Proyecto
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text animate-on-scroll">
+                    <span class="section-tag">Nosotros</span>
+                    <h2 class="section-title">
+                        Innovación en 
+                        <span class="highlight">Cada Pixel</span>
+                    </h2>
+                    <p class="about-description">
+                        Somos un equipo apasionado de diseñadores, desarrolladores y estrategas 
+                        digitales que creen en el poder transformador de la tecnología y el diseño.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item stagger-child">
+                            <div class="feature-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Innovación Constante</h3>
+                                <p>Siempre a la vanguardia de las últimas tendencias y tecnologías.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item stagger-child">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Enfoque Colaborativo</h3>
+                                <p>Trabajamos mano a mano contigo en cada etapa del proyecto.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item stagger-child">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Resultados Medibles</h3>
+                                <p>Cada decisión está respaldada por datos y métricas concretas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual animate-on-scroll">
+                    <div class="visual-container">
+                        <div class="visual-card card-primary">
+                            <div class="card-header">
+                                <div class="card-dots">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <div class="progress-item">
+                                    <span class="progress-label">Diseño UI/UX</span>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" data-progress="95"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <span class="progress-label">Desarrollo</span>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" data-progress="90"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-item">
+                                    <span class="progress-label">Marketing</span>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" data-progress="85"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="visual-stats">
+                            <div class="stat-circle">
+                                <div class="circle-progress" data-percentage="98">
+                                    <span class="percentage">98%</span>
+                                </div>
+                                <span class="stat-label">Satisfacción</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-tag">Equipo</span>
+                <h2 class="section-title">
+                    Mentes Creativas 
+                    <span class="highlight">Extraordinarias</span>
+                </h2>
+                <p class="section-description">
+                    Conoce a los talentosos profesionales que hacen posible 
+                    cada proyecto excepcional.
+                </p>
+            </div>
+            
+            <div class="team-grid animate-on-scroll">
+                <div class="team-member stagger-child">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="Alex Rivera">
+                        <div class="member-overlay">
+                            <div class="member-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Alex Rivera</h3>
+                        <p class="member-role">Creative Director</p>
+                        <p class="member-description">
+                            Visionario del diseño con más de 8 años transformando 
+                            ideas en experiencias visuales impactantes.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="team-member stagger-child">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=300&h=300&fit=crop&crop=face" alt="Sofia Chen">
+                        <div class="member-overlay">
+                            <div class="member-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Sofia Chen</h3>
+                        <p class="member-role">Lead Developer</p>
+                        <p class="member-description">
+                            Arquitecta de código que convierte diseños complejos 
+                            en aplicaciones web robustas y escalables.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="team-member stagger-child">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face" alt="Marcus Johnson">
+                        <div class="member-overlay">
+                            <div class="member-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Marcus Johnson</h3>
+                        <p class="member-role">Strategy Director</p>
+                        <p class="member-description">
+                            Estratega digital que combina insights de mercado 
+                            con creatividad para impulsar resultados excepcionales.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="team-member stagger-child">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face" alt="Emma Thompson">
+                        <div class="member-overlay">
+                            <div class="member-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Emma Thompson</h3>
+                        <p class="member-role">UX Designer</p>
+                        <p class="member-description">
+                            Especialista en experiencia de usuario que crea 
+                            interfaces intuitivas centradas en las personas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info animate-on-scroll">
+                    <span class="section-tag">Contacto</span>
+                    <h2 class="section-title">
+                        Hagamos Realidad 
+                        <span class="highlight">Tu Visión</span>
+                    </h2>
+                    <p class="contact-description">
+                        ¿Tienes un proyecto en mente? Nos encantaría escuchar tu historia 
+                        y ayudarte a crear algo extraordinario.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method stagger-child">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Email</h3>
+                                <p>hello@creativeflow.agency</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method stagger-child">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Teléfono</h3>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method stagger-child">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Oficina</h3>
+                                <p>123 Creative Street<br>Design District, NY 10001</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links stagger-child">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form animate-on-scroll">
+                    <form class="form">
+                        <div class="form-group">
+                            <label for="name">Nombre *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Empresa</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">Presupuesto</label>
+                            <select id="budget" name="budget">
+                                <option value="">Seleccionar rango</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-25k">$10,000 - $25,000</option>
+                                <option value="25k-50k">$25,000 - $50,000</option>
+                                <option value="50k+">$50,000+</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="services">Servicios de Interés</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services[]" value="design">
+                                    <span class="checkmark"></span>
+                                    Diseño UI/UX
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services[]" value="development">
+                                    <span class="checkmark"></span>
+                                    Desarrollo Web
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services[]" value="branding">
+                                    <span class="checkmark"></span>
+                                    Branding
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="services[]" value="marketing">
+                                    <span class="checkmark"></span>
+                                    Marketing Digital
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large btn-full">
+                            Enviar Mensaje
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <div class="logo-shape"></div>
+                            </div>
+                            <span class="logo-text">CreativeFlow</span>
+                        </div>
+                        <p class="footer-description">
+                            Transformamos ideas en experiencias digitales extraordinarias 
+                            que conectan, inspiran y convierten.
+                        </p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h3 class="footer-title">Servicios</h3>
+                            <ul class="footer-list">
+                                <li><a href="#">Diseño UI/UX</a></li>
+                                <li><a href="#">Desarrollo Web</a></li>
+                                <li><a href="#">Branding</a></li>
+                                <li><a href="#">Marketing Digital</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-column">
+                            <h3 class="footer-title">Empresa</h3>
+                            <ul class="footer-list">
+                                <li><a href="#about">Nosotros</a></li>
+                                <li><a href="#team">Equipo</a></li>
+                                <li><a href="#work">Portfolio</a></li>
+                                <li><a href="#contact">Contacto</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-column">
+                            <h3 class="footer-title">Recursos</h3>
+                            <ul class="footer-list">
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">Casos de Estudio</a></li>
+                                <li><a href="#">Guías</a></li>
+                                <li><a href="#">FAQ</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-column">
+                            <h3 class="footer-title">Síguenos</h3>
+                            <div class="footer-social">
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p class="footer-copyright">
+                        © 2025 CreativeFlow Agency. Todos los derechos reservados.
+                    </p>
+                    <p class="footer-credits">WebCreacion by Jonathan Puma Quispe</p>
+                    <div class="footer-legal">
+                        <a href="#">Política de Privacidad</a>
+                        <a href="#">Términos de Servicio</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
